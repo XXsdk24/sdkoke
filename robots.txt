@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://xxsdk24.github.io/sdkoke/sitemap.xml
+Sitemap: https://xxsdk24.github.io/sdkoke/world/sitemap.xml
